@@ -2067,3 +2067,17 @@ body.bt-lock{overflow:hidden}
 .gbline[hidden]{display:none}
 .gbline .gl-tag{background:var(--sea); color:var(--sea-ink); font-weight:700; font-size:12.5px; padding:0 10px; border-radius:99px}
 .gbline .gl-more{font-size:13.5px; text-decoration:underline}
+
+/* 深色模式補強（2026-11-30）：上面這些區塊寫死淺底或深字，深色模式下字會看不見。
+   新增區塊請用 var(--white)／var(--soft)／var(--muted)，不要寫死色碼。 */
+html[data-theme="dark"] :is(.st-pick,.st-vids,.ask-card,.ask-miss,.ck-tbl th,.toolcard,.bt-note){background:#26332C}   /* 比底色亮一階，看得出是卡片 */
+html[data-theme="dark"] .st-pick:hover,html[data-theme="dark"] .st-pick.on{background:var(--soft-2)}
+html[data-theme="dark"] :is(.st-sub,.bt-sub,.bt-hint,.bt-opt,.toolcard p){color:var(--muted)}
+html[data-theme="dark"] .bt-mode button:not(.on){background:var(--white)}
+html[data-theme="dark"] .ask-card mark{background:#2F4A3C}
+html[data-theme="dark"] .tc-pheno{color:#10201A}
+html[data-theme="dark"] .ir-tag{background:#17271D; color:#A9D8BC}
+html[data-theme="dark"] .ir-row.hi .ir-tag{background:#3A231C; color:#F0B9A8}
+html[data-theme="dark"] .shopfeat{background:var(--white); border-color:var(--line)}
+html[data-theme="dark"] .shopfeat p{color:var(--ink)}
+html[data-theme="dark"] .shopfeat .sf-when{color:var(--head)}
