@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/site.css?v=1aafe0dc">
+<link rel="stylesheet" href="../assets/site.css?v=f83acd8d">
 
 </head>
 <body>
@@ -424,7 +424,7 @@ var now=new Date();now.setHours(0,0,0,0);
 document.querySelectorAll('.hbuy,.buyfab').forEach(function(el){
   var o=p(el.dataset.open),e=p(el.dataset.end); if(!o||!e||now<o||now>e) return;
   var dd=Math.round((e-now)/86400000)+1; el.classList.add('sale');
-  var t=el.querySelector('span'); if(t) t.textContent='本週團購'; el.setAttribute('aria-label','本週團購');   // 含當天：到結束日還有幾天可買
+  var name=el.dataset.label||'本週團購'; var t=el.querySelector('span'); if(t) t.textContent=name; el.setAttribute('aria-label',name);   // 含當天：到結束日還有幾天可買
   var b=el.querySelector('.buydays'); if(b) b.textContent=(dd<=1?'最後一天':'剩 '+dd+' 天');
 });})();</script>
 <footer class="site">
