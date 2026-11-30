@@ -2082,3 +2082,8 @@ html[data-theme="dark"] .shopfeat{background:var(--white); border-color:var(--li
 html[data-theme="dark"] .shopfeat p{color:var(--ink)}
 html[data-theme="dark"] .shopfeat .sf-when{color:var(--head)}
 .gb h2[hidden]{display:none}
+
+/* 早餐信訂閱框：手機版 Email 欄超出卡片（2026-11-30）。輸入框的預設寬度會把格子撐開，鎖住最小寬度 */
+.subbox{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}
+.subbox > *,.subbox .row > *{min-width:0}
+@media (max-width:900px){ .subbox{grid-template-columns:minmax(0,1fr)} .subbox input[type=email]{width:100%; flex:none} }
