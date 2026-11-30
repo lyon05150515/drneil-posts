@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/site.css?v=7d5d9434">
+<link rel="stylesheet" href="../assets/site.css?v=7061dff8">
 <meta name="robots" content="noindex, nofollow, noarchive">
 </head>
 <body>
@@ -69,7 +69,10 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')shut()})})()
       ? await crypto.subtle.deriveKey({name: 'PBKDF2', salt: enc('drneil.tw/tg'), iterations: 200000, hash: 'SHA-256'},
           await crypto.subtle.importKey('raw', enc(k), 'PBKDF2', false, ['deriveKey']), {name: 'AES-GCM', length: 128}, false, ['decrypt'])
       : await crypto.subtle.importKey('raw', b(k), 'AES-GCM', false, ['decrypt']);
-    const pt = await crypto.subtle.decrypt({name: 'AES-GCM', iv: b(box.dataset.iv)}, key, b(box.dataset.ct));
+    let iv = box.dataset.iv, ct = box.dataset.ct, z = box.dataset.z && typeof DecompressionStream === 'function';
+    if (box.dataset.z && !z) { const r = await (await fetch(box.dataset.z)).json(); iv = r.iv; ct = r.ct; }
+    let pt = await crypto.subtle.decrypt({name: 'AES-GCM', iv: b(iv)}, key, b(ct));
+    if (z) pt = await new Response(new Blob([pt]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
     const d = JSON.parse(new TextDecoder().decode(pt));
     if (d.go) return location.replace(d.go);
     document.title = d.title + ' - 思思醫師';
