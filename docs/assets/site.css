@@ -2081,3 +2081,4 @@ html[data-theme="dark"] .ir-row.hi .ir-tag{background:#3A231C; color:#F0B9A8}
 html[data-theme="dark"] .shopfeat{background:var(--white); border-color:var(--line)}
 html[data-theme="dark"] .shopfeat p{color:var(--ink)}
 html[data-theme="dark"] .shopfeat .sf-when{color:var(--head)}
+.gb h2[hidden]{display:none}

@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/site.css?v=f05a2e1c">
+<link rel="stylesheet" href="../assets/site.css?v=f8535d76">
 
 </head>
 <body>
@@ -57,7 +57,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')shut()})})()
   <p class="gb-hint">在臉書或 LINE 裡點了沒反應時，請改用 Safari 或 Chrome 開啟本頁。</p>
 </div>
 <script>(function(){
-  var box=document.getElementById('groupbuy'), now=Date.now(), n=0;
+  var box=document.getElementById('groupbuy'), now=Date.now(), n=0, soon=0;
   function md(d){ return d.toLocaleDateString('en-US',{timeZone:'Asia/Taipei',month:'numeric',day:'numeric'}); }
   box.querySelectorAll('.gb-item').forEach(function(li){
     var o=new Date(li.dataset.open), e=new Date(li.dataset.end); if(now>e) return;
@@ -65,8 +65,9 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')shut()})})()
     s.textContent=live?'進行中':md(o)+' 開團'; if(live) li.classList.add('live');
     if(live){ var g=li.querySelector('.gb-go'); if(g) g.hidden=false;
       li.querySelectorAll('.gb-cal').forEach(function(c){ c.hidden=true; }); }   // 已開團就不用加行事曆（Neil 2026-11-30）
-    li.hidden=false; n++;
+    li.hidden=false; n++; if(!live) soon++;
   });
+  if(!soon) box.querySelector('h2').hidden=true;   // 只有進行中的檔期時不是「預告」，標題拿掉（Neil 2026-11-30）
   if(n){ box.hidden=false; if(location.hash==='#groupbuy') box.scrollIntoView(); }
 })();</script>
   
