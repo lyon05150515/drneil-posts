@@ -2089,3 +2089,4 @@ html[data-theme="dark"] .shopfeat .sf-when{color:var(--head)}
 @media (max-width:900px){ .subbox{grid-template-columns:minmax(0,1fr)} .subbox input[type=email]{width:100%; flex:none} }
 /* 頁尾社群連結：手指好點，至少 44px 高（2026-11-30） */
 footer.site .soc a{display:inline-flex; align-items:center; min-height:44px; padding:0 6px}
+.gb-note{margin:.3em 0 0;font-size:.92em;color:var(--muted);line-height:1.6}

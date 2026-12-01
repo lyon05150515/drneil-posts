@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//drneil.tw//groupbuy//ZH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:思思醫師團購
+X-WR-TIMEZONE:Asia/Taipei
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:2026-12-coffee-open@drneil.tw
+DTSTAMP:20261206T160000Z
+DTSTART:20261207T020000Z
+DTEND:20261207T023000Z
+SUMMARY:開團：核桃肽機能耳掛咖啡＋駭客咖啡團購（思
+ 思醫師）
+DESCRIPTION:團購期間：12/7（一） – 12/13（日）\n核桃肽機
+ 能耳掛咖啡：添加核桃肽的耳掛包，有衣索匹亞、巴西
+ 、瓜地馬拉三種豆（對堅果過敏者請勿飲用）。\n駭客
+ 咖啡：LED 浮風式雙熱源低溫極淺焙，有咖啡豆和耳掛
+ 包，產地有瓜地馬拉、衣索匹亞。\n本檔優惠：核桃肽
+ 耳掛咖啡買二送一；兩款都能用折扣碼 DRNEIL100 再折 100
+  元。\n訂購網站在這裡：https://drneil.tw/buy/
+URL:https://drneil.tw/buy/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:開團：核桃肽機能耳掛咖啡＋駭客咖啡團購（
+ 思思醫師）
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-coffee-end@drneil.tw
+DTSTAMP:20261206T160000Z
+DTSTART:20261213T020000Z
+DTEND:20261213T023000Z
+SUMMARY:今天收團：核桃肽機能耳掛咖啡＋駭客咖啡團購
+ （思思醫師）
+DESCRIPTION:團購期間：12/7（一） – 12/13（日）\n核桃肽機
+ 能耳掛咖啡：添加核桃肽的耳掛包，有衣索匹亞、巴西
+ 、瓜地馬拉三種豆（對堅果過敏者請勿飲用）。\n駭客
+ 咖啡：LED 浮風式雙熱源低溫極淺焙，有咖啡豆和耳掛
+ 包，產地有瓜地馬拉、衣索匹亞。\n本檔優惠：核桃肽
+ 耳掛咖啡買二送一；兩款都能用折扣碼 DRNEIL100 再折 100
+  元。\n訂購網站在這裡：https://drneil.tw/buy/
+URL:https://drneil.tw/buy/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:今天收團：核桃肽機能耳掛咖啡＋駭客咖啡團
+ 購（思思醫師）
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
