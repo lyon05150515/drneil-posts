@@ -2138,3 +2138,19 @@ footer.site .soc a{display:inline-flex; align-items:center; min-height:44px; pad
   .gw-hero .ph{aspect-ratio:4/3}
   .gw-sec{margin:10px 0 0}
 }
+
+/* Telegram 短文新版排版（2026-12-07；Friday 的研究小檔案／粗體小標／門診做法／結尾金句） */
+.content p.hook{font-size:19px; color:var(--head)}
+.tgfacts{background:var(--soft); border-radius:14px; padding:16px 22px; margin:0 0 1.6em; font-size:16px; line-height:1.85}
+.tgfacts .k,.tgdoc .k{font-size:13px; letter-spacing:.12em; color:var(--green); font-weight:700; margin-bottom:6px}
+.tgfacts dl{display:grid; grid-template-columns:auto 1fr; gap:4px 16px; margin:0}
+.tgfacts dt{color:var(--green); font-weight:700} .tgfacts dd{margin:0}
+.tgpt{display:grid; grid-template-columns:34px 1fr; gap:0 12px; margin:0 0 1.5em}
+.tgpt .n{width:30px; height:30px; border-radius:50%; background:var(--green); color:var(--bg); font-weight:700; font-size:15px;
+  display:flex; align-items:center; justify-content:center; margin-top:6px; line-height:1}
+.content .tgpt h3{margin:0 0 4px; font-size:19px; color:var(--head)}
+.content .tgpt p{margin:0}
+.tgdoc{border:1.5px solid var(--mid); border-radius:14px; padding:14px 22px; margin:0 0 1.6em}
+.content .tgdoc p{margin:0}
+.tgclose{font-size:20px; font-weight:700; color:var(--head); text-align:center; line-height:1.7;
+  padding:20px 8px; margin:0 0 1.6em; border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
