@@ -48,13 +48,14 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')shut()})})()
 
 <a class="gbline" id="gbline" hidden href="./shop/#groupbuy"><span class="gl-tag"></span><b></b><span class="gl-more">團購預告 →</span></a>
 <script>(function(){
-  var now=Date.now(), all=[{"t": "Kai 康普茶", "o": "2026-11-30T00:00:00+08:00", "e": "2026-12-07T23:59:00+08:00"}, {"t": "核桃肽機能耳掛咖啡＋駭客咖啡", "o": "2026-12-08T00:00:00+08:00", "e": "2026-12-20T23:59:00+08:00"}].filter(function(r){ return now<=new Date(r.e); });
+  var now=Date.now(), all=[{"t": "Kai 康普茶", "o": "2026-11-30T00:00:00+08:00", "e": "2026-12-07T23:59:00+08:00", "u": ""}, {"t": "核桃肽機能耳掛咖啡＋駭客咖啡", "o": "2026-12-08T00:00:00+08:00", "e": "2026-12-20T23:59:00+08:00", "u": "https://drneil.tw/product/hackercoffee/"}].filter(function(r){ return now<=new Date(r.e); });
   var r=all.filter(function(r){ return now<new Date(r.o); })[0] || all[0]; if(!r) return;
   function md(s){ return new Date(s).toLocaleDateString('en-US',{timeZone:'Asia/Taipei',month:'numeric',day:'numeric'}); }
   var a=document.getElementById('gbline'), soon=now<new Date(r.o);
   a.querySelector('.gl-tag').textContent=soon?'下一檔 '+md(r.o):'團購進行中';
   a.querySelector('b').textContent=r.t+(soon?'':'（到 '+md(r.e)+'）');
   a.querySelector('.gl-more').textContent=soon?'團購預告 →':'去看看 →';
+  if(!soon && r.u) a.href=r.u;   // 團購進行中且有站內頁（groupbuys.json 的 site_url）就直接到那頁（Neil 2026-12-08）
   a.hidden=false;
 })();</script>
 <section class="hero"><div class="wrap">
