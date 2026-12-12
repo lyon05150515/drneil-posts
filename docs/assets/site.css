@@ -2154,3 +2154,12 @@ footer.site .soc a{display:inline-flex; align-items:center; min-height:44px; pad
 .content .tgdoc p{margin:0}
 .tgclose{font-size:20px; font-weight:700; color:var(--head); text-align:center; line-height:1.7;
   padding:20px 8px; margin:0 0 1.6em; border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+
+/* Nick Norwitz 整理（隱藏空間，2026-12-13） */
+.nn .nnback{margin:0 0 10px; font-size:15px}
+.nn .nnmeta{color:var(--muted, #6b7d70); font-size:15px; margin:4px 0 14px}
+.nn .nnmeta strong{color:var(--head)}
+.nn .nnlead{background:var(--soft); border-left:4px solid var(--mid); border-radius:0 12px 12px 0; padding:12px 18px; font-weight:600; line-height:1.8; margin-bottom:8px}
+.nn .nnone{margin:6px 0 0; font-size:15px; line-height:1.75; color:var(--ink)}
+.nn .nnnav{display:flex; flex-direction:column; gap:10px; margin-top:28px; padding-top:16px; border-top:1px solid var(--line); font-size:15px}
+.nn .ev{display:inline-block; color:#fff; border-radius:4px; padding:0 6px; font-size:12px; line-height:20px; margin-right:4px; white-space:nowrap; vertical-align:1px; font-weight:400}
