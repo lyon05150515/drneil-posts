@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>思思醫師｜家醫專欄</title><link>https://drneil.tw/</link>
 <description>李思賢醫師（思思醫師）：用天然的方式打開身體的自癒能力。代謝健康、胰島素阻抗、抗老化與功能醫學。</description><language>zh-TW</language>
+<item><title>IgE和IgG在治療過敏上的角色</title><link>https://drneil.tw/2026/12/12/ige-igg/</link>
+<guid>https://drneil.tw/2026/12/12/ige-igg/</guid>
+<pubDate>Sat, 12 Dec 2026 08:00:00 +0800</pubDate>
+<description>食物過敏和不耐症不同，前者是IgE介導的快速反應，後者是IgG相關的延遲反應，兩者檢測和治療方式各異。</description></item>
 <item><title>血管的備用電源，藏在嘴巴裡</title><link>https://drneil.tw/2026/12/08/nitric-oxide-backup-system/</link>
 <guid>https://drneil.tw/2026/12/08/nitric-oxide-backup-system/</guid>
 <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
@@ -117,8 +121,4 @@
 <guid>https://drneil.tw/2026/10/18/zinc/</guid>
 <pubDate>Sun, 18 Oct 2026 08:00:00 +0800</pubDate>
 <description>鋅為必需營養素主掌免疫與甲狀腺功能，缺乏導致掉髮與味覺喪失，建議每日25毫克攝取量與銅的比例為1:1。</description></item>
-<item><title>時間型 chronotype</title><link>https://drneil.tw/2026/10/17/chronotype/</link>
-<guid>https://drneil.tw/2026/10/17/chronotype/</guid>
-<pubDate>Sat, 17 Oct 2026 08:00:00 +0800</pubDate>
-<description>人可分為早鳥型與夜鶯型，與基因和年齡有關，約40%為早鳥型、30%為夜鶯型，晚睡未必是真夜鶯，可能是藍光抑制退黑激素所致。</description></item>
 </channel></rss>
