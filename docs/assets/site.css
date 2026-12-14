@@ -2167,7 +2167,9 @@ footer.site .soc a{display:inline-flex; align-items:center; min-height:44px; pad
 /* Norwitz 已讀勾選＋自我檢查題（2026-12-14） */
 .nn .nnread{display:inline-flex; align-items:center; gap:8px; font-size:15px; color:var(--head); background:var(--soft); border-radius:99px; padding:6px 14px; cursor:pointer; margin:0 0 12px; user-select:none}
 .nn .nnread input{width:18px; height:18px; accent-color:var(--green); margin:0}
-.nn .nnread.end{margin:18px 0 0; font-weight:600}
+.nn .nnread.end{margin:0; font-weight:600}
+.nn .nnend{display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin:18px 0 0}
+.nn .nnend .nnhome{margin:0}
 .nn .nnread.sm{font-size:13.5px; padding:3px 11px; margin:0}
 .nn .tgitem .nnread.sm{float:right; margin:2px 0 6px 10px}
 .nn .tgitem.isread h2 a{color:var(--muted)}
