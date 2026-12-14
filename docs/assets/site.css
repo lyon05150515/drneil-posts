@@ -2163,3 +2163,27 @@ footer.site .soc a{display:inline-flex; align-items:center; min-height:44px; pad
 .nn .nnone{margin:6px 0 0; font-size:15px; line-height:1.75; color:var(--ink)}
 .nn .nnnav{display:flex; flex-direction:column; gap:10px; margin-top:28px; padding-top:16px; border-top:1px solid var(--line); font-size:15px}
 .nn .ev{display:inline-block; color:#fff; border-radius:4px; padding:0 6px; font-size:12px; line-height:20px; margin-right:4px; white-space:nowrap; vertical-align:1px; font-weight:400}
+
+/* Norwitz 已讀勾選＋自我檢查題（2026-12-14） */
+.nn .nnread{display:inline-flex; align-items:center; gap:8px; font-size:15px; color:var(--head); background:var(--soft); border-radius:99px; padding:6px 14px; cursor:pointer; margin:0 0 12px; user-select:none}
+.nn .nnread input{width:18px; height:18px; accent-color:var(--green); margin:0}
+.nn .nnread.end{margin:18px 0 0; font-weight:600}
+.nn .nnread.sm{font-size:13.5px; padding:3px 11px; margin:0}
+.nn .tgitem .nnread.sm{float:right; margin:2px 0 6px 10px}
+.nn .tgitem.isread h2 a{color:var(--muted)}
+.nn .tgitem.nnhid{display:none}
+.nn .nnbar{display:flex; align-items:center; gap:12px; flex-wrap:wrap; font-size:14.5px; color:var(--muted)}
+.nn .nnquiz{margin-top:32px; padding:20px 22px; border:1.5px solid var(--mid); border-radius:16px}
+.nn .nnquiz h2{margin:0 0 14px; font-size:20px; color:var(--head)}
+.nn .nnq{margin:0 0 20px}
+.nn .nnq .qq{font-weight:600; margin:0 0 10px; line-height:1.75}
+.nn .nnq .qo{display:flex; flex-direction:column; gap:8px}
+.nn .nnq .qo button{text-align:left; font:inherit; font-size:15.5px; line-height:1.6; padding:10px 14px; border-radius:12px; border:1.5px solid var(--line); background:var(--white); color:var(--ink); cursor:pointer}
+.nn .nnq .qo button:hover{border-color:var(--mid)}
+.nn .nnq .qo button.right{border-color:var(--green); background:var(--soft); font-weight:600}
+.nn .nnq .qo button.right::after{content:"  ✓"; color:var(--green)}
+.nn .nnq .qo button.wrong{border-color:#b4533f; text-decoration:line-through; opacity:.75}
+.nn .nnq .qo button.wrong::after{content:"  ✗"; color:#b4533f}
+.nn .nnq .qwhy{margin:10px 0 0; padding:10px 14px; background:var(--soft); border-radius:10px; font-size:15px; line-height:1.75}
+.nn .qscore{font-weight:700; color:var(--head); margin:4px 0 8px}
+.nn .qredo{margin:0}

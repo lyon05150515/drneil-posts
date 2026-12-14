@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/site.css?v=e8ea1694">
+<link rel="stylesheet" href="../assets/site.css?v=b7620dc6">
 <meta name="robots" content="noindex, nofollow, noarchive">
 </head>
 <body>
@@ -77,6 +77,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')shut()})})()
     if (d.go) return location.replace(d.go);
     document.title = d.title + ' - 思思醫師';
     box.innerHTML = d.html;
+    document.dispatchEvent(new Event('tgready'));
     const c = document.getElementById('tgcopy');
     if (c) c.onclick = () => navigator.clipboard.writeText(location.href).then(() => { c.textContent = '已複製連結'; });
     const q = document.getElementById('tgq');
