@@ -2189,3 +2189,5 @@ footer.site .soc a{display:inline-flex; align-items:center; min-height:44px; pad
 .nn .nnq .qwhy{margin:10px 0 0; padding:10px 14px; background:var(--soft); border-radius:10px; font-size:15px; line-height:1.75}
 .nn .qscore{font-weight:700; color:var(--head); margin:4px 0 8px}
 .nn .qredo{margin:0}
+.ol-two .small{font-size:14.5px; color:var(--muted); line-height:1.7}
+.ol-two img.fit{object-fit:contain; background:#fff}
