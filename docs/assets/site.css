@@ -553,6 +553,11 @@ html[data-theme="dark"] .card .thumb,html[data-theme="dark"] .pcard .thumb,html[
 html[data-theme="dark"] .content b,html[data-theme="dark"] .content strong{background:linear-gradient(transparent 62%,#2F4A3C 62%)}
 html[data-theme="dark"] .hbuy,html[data-theme="dark"] .buyfab,html[data-theme="dark"] .tgjoin,html[data-theme="dark"] .ytband{background:#22382C}
 html[data-theme="dark"] .hbuy.sale,html[data-theme="dark"] .buyfab.sale{background:var(--sea)}
+/* 該檔專屬色：groupbuys.json 的 btn_tone（2026-12-22 Neil：野櫻莓紫，跟沙棘油的橘區分） */
+.hbuy[data-tone="berry"],.buyfab[data-tone="berry"]{--sea:#7A3B80; --sea-d:#5E2A64; --sea-ink:#FFFFFF}
+.sale[data-tone="berry"].hbuy,.sale[data-tone="berry"].buyfab{box-shadow:0 0 0 2px rgba(255,255,255,.55),0 5px 18px rgba(90,37,96,.38)}
+.sale[data-tone="berry"].hbuy::after,.sale[data-tone="berry"].buyfab::after{background:#D3A3DA}
+.sale[data-tone="berry"].hbuy .buydays,.sale[data-tone="berry"].buyfab .buydays{color:#5A2560}
 html[data-theme="dark"] footer.site{border-top:1px solid var(--line)}
 html[data-theme="dark"] .btn{color:#10201A}
 html[data-theme="dark"] .btn.ghost{color:var(--green)}
@@ -2210,7 +2215,16 @@ footer.site .soc a{display:inline-flex; align-items:center; min-height:44px; pad
 .eptx b{display:block; font-size:18px; line-height:1.55; color:var(--head)}
 @media (max-width:520px){ .epbar{gap:14px; padding:12px} .epth{width:124px} .eptx b{font-size:16.5px} }
 
-/* ── Health Share 合作夥伴頁（product_pages/healthshare.html，2026-12-22）：主軸是「來源」與「一天的餐桌」；介面只用綠色系，紫、橘由照片帶 ── */
+/* ── Health Share 合作夥伴頁（product_pages/healthshare.html，2026-12-22）：主軸是「來源」與「一天的餐桌」；介面用紫色系 ── */
+/* 2026-12-22 Neil 指定這一頁用紫色系（代表野櫻莓；橘色留給沙棘油團購）：只換 .hs 內容區的變數，頁首頁尾仍是綠色 */
+.hs{--bg:#FBF7FB; --white:#FFFDFF; --soft:#F0E4F0; --soft-2:#E5D3E6; --mid:#B48DB8; --green:#7A3B80; --green-d:#5E2A64;
+  --head:#43194A; --ink:#3A2F3C; --muted:#75647A; --line:#E6D8E7; color:var(--ink)}
+html[data-theme="dark"] .hs{--bg:#1A131C; --white:#231A26; --soft:#2C2130; --soft-2:#38293D; --mid:#8D6493; --green:#D3A3DA; --green-d:#E6C6EA;
+  --head:#F5E8F7; --ink:#E0D5E2; --muted:#AE9DB2; --line:#403144; background:var(--bg)}
+.hs h1,.hs h2,.hs h3{color:var(--head)}
+.hs-hero{background:#5A2560!important; --ink:#F3E4F4; --head:#FFFFFF; --green:#F2D9F4; --green-d:#FFFFFF; --muted:#DCC0DF; --bg:#43194A}
+html[data-theme="dark"] .hs-hero{background:#43194A!important}
+.hs-hero .hs-state.live{background:#FFFFFF; color:#5A2560}
 .hs-hero{display:grid; grid-template-columns:1fr 1fr; background:var(--soft)}
 .hs-hero>img{width:100%; height:100%; min-height:540px; max-height:680px; object-fit:cover; object-position:50% 45%; display:block}
 .hs-hero .tx{display:flex; flex-direction:column; justify-content:center; padding:56px clamp(28px,5vw,84px)}
