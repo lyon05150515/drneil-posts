@@ -2209,3 +2209,73 @@ footer.site .soc a{display:inline-flex; align-items:center; min-height:44px; pad
 .eptx small{display:block; font-size:14px; color:var(--muted); line-height:1.6}
 .eptx b{display:block; font-size:18px; line-height:1.55; color:var(--head)}
 @media (max-width:520px){ .epbar{gap:14px; padding:12px} .epth{width:124px} .eptx b{font-size:16.5px} }
+
+/* ── Health Share 合作夥伴頁（product_pages/healthshare.html，2026-12-22）：主軸是「來源」與「一天的餐桌」；介面只用綠色系，紫、橘由照片帶 ── */
+.hs-hero{display:grid; grid-template-columns:1fr 1fr; background:var(--soft)}
+.hs-hero>img{width:100%; height:100%; min-height:540px; max-height:680px; object-fit:cover; object-position:50% 45%; display:block}
+.hs-hero .tx{display:flex; flex-direction:column; justify-content:center; padding:56px clamp(28px,5vw,84px)}
+.hs-by{margin:0; font-size:17px; font-weight:600; color:var(--green); letter-spacing:.06em}
+.hs-hero h1,.hs-why h2,.hs-head h2,.hs-three h3,.hs-day h3{font-family:"Noto Serif TC","Songti TC",serif; font-weight:600}
+.hs-hero h1{font-size:50px; line-height:1.3; margin:8px 0 10px; letter-spacing:.05em}
+.hs-hero .sub{font-size:18px; color:var(--ink); margin:0 0 26px}
+.hs-when{display:flex; flex-wrap:wrap; align-items:center; gap:8px 14px; margin:0 0 22px; font-size:17px; font-weight:600; color:var(--head)}
+.hs-state{background:var(--green); color:var(--bg); border-radius:99px; padding:3px 16px; font-size:15px}
+.hs-state.live{background:var(--sea); color:var(--sea-ink)}
+.hs-act[hidden]{display:none}
+.hs-act .btn{margin:0 10px 10px 0; padding:12px 28px}
+.hs-act .cf-note{margin:6px 0 0}
+.hs-why{display:grid; grid-template-columns:1fr 1fr; gap:72px; align-items:center}
+.hs-why h2{font-size:30px; line-height:1.5; margin:0 0 20px}
+.hs-why p{margin:0 0 1.1em}
+.hs-why .hs-sign{margin:0; color:var(--muted)}
+.hs-why dl,.hs-info{margin:0; border-top:1px solid var(--line)}
+.hs-why dl div,.hs-info div{display:grid; grid-template-columns:7.5em 1fr; gap:18px; padding:18px 0; border-bottom:1px solid var(--line)}
+.hs-why dt,.hs-info dt{color:var(--muted)}
+.hs-why dd,.hs-info dd{margin:0}
+.hs-why dd{font-weight:600; color:var(--head)}
+.hs-why dd span{display:block; font-weight:400; font-size:15.5px; line-height:1.7; color:var(--ink)}
+.hs-head{text-align:center; max-width:640px; margin:0 auto 40px}
+.hs-head h2{font-size:29px; line-height:1.5; margin:0 0 8px}
+.hs-head p{margin:0; color:var(--muted)}
+.hs-three{display:grid; grid-template-columns:repeat(3,1fr); gap:24px}
+.hs-three article{background:var(--white); border-radius:var(--r); overflow:hidden}
+.hs-three img{width:100%; aspect-ratio:1/1; object-fit:cover; display:block}
+.hs-three .in{padding:24px 26px 28px}
+.hs-three h3{font-size:23px; margin:0; line-height:1.5}
+.hs-three .taste{margin:2px 0 12px; color:var(--green); font-weight:600}
+.hs-three p{margin:0; font-size:16px}
+.hs-three dl{display:grid; grid-template-columns:auto 1fr; gap:8px 14px; margin:16px 0 0; padding-top:16px; border-top:1px solid var(--line); font-size:15.5px; line-height:1.75}
+.hs-three dt{color:var(--muted); white-space:nowrap}
+.hs-three dd{margin:0}
+.hs-day{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(4,1fr); gap:22px}
+.hs-day img{width:100%; aspect-ratio:4/5; object-fit:cover; display:block; border-radius:var(--r); margin-bottom:16px}
+.hs-day b{color:var(--green); font-size:15.5px}
+.hs-day h3{font-size:20px; margin:0 0 4px; line-height:1.5}
+.hs-day p{margin:0; font-size:15.5px; line-height:1.8}
+.hs-sets{width:100%; border-collapse:collapse; background:var(--white); border-radius:var(--r); overflow:hidden; text-align:left; font-size:16px}
+.hs-sets th,.hs-sets td{padding:14px 24px; border-bottom:1px solid var(--line); vertical-align:top; line-height:1.7}
+.hs-sets tr:last-child>*{border-bottom:0}
+.hs-sets thead th{font-size:14.5px; font-weight:500; color:var(--muted)}
+.hs-sets tbody th{width:36%; font-weight:600; color:var(--head)}
+.hs-sets i{font-style:normal; display:inline-block; margin-left:10px; padding:0 10px; border-radius:99px; background:var(--soft); color:var(--green-d); font-size:14px; white-space:nowrap}
+.hs-end{text-align:center; margin-top:36px}
+.hs-end .btn{margin:0; padding:13px 34px}
+.hs-end [hidden]{display:none}
+@media (max-width:900px){
+  .hs-hero{grid-template-columns:1fr}
+  .hs-hero>img{min-height:0; aspect-ratio:4/3; height:auto}
+  .hs-hero .tx{padding:28px 24px 36px}
+  .hs-hero h1{font-size:36px}
+  .hs-hero .sub{font-size:17px; margin-bottom:18px}
+  .hs-why{grid-template-columns:1fr; gap:30px}
+  .hs-why h2,.hs-head h2{font-size:25px}
+  .hs-head{margin-bottom:28px}
+  .hs-three{grid-template-columns:1fr}
+  .hs-three img{aspect-ratio:4/3}
+  .hs-day{grid-template-columns:1fr; gap:18px}
+  .hs-day li{display:grid; grid-template-columns:118px 1fr; gap:16px; align-items:center}
+  .hs-day img{margin:0; aspect-ratio:1/1}
+  .hs-why dl div,.hs-info div{grid-template-columns:6em 1fr; gap:12px; padding:14px 0}
+  .hs-sets th,.hs-sets td{padding:12px 16px}
+  .hs-sets i{margin-left:0; display:table}
+}

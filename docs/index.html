@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="./assets/site.css?v=42089edc">
+<link rel="stylesheet" href="./assets/site.css?v=cc951d0b">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "李思賢", "alternateName": "思思醫師", "honorificSuffix": "醫師", "jobTitle": "高雄初日診所 院長", "url": "https://drneil.tw/about/", "image": "https://drneil.tw/assets/photo/about.jpg", "sameAs": ["https://www.facebook.com/dr.neillee/", "https://www.instagram.com/neillee7911/", "https://www.youtube.com/channel/UCnXuYL4MkLagrs1G86lZvkQ", "https://t.me/drneil_health"], "worksFor": {"@type": "MedicalClinic", "name": "初日診所", "address": "高雄市左營區自由二路220號", "telephone": "07-550-7551"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "思思醫師", "url": "https://drneil.tw/"}</script><link rel="preload" as="image" href="./assets/photo/hero.jpg.webp">
 </head>
 <body>
@@ -48,14 +48,14 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')shut()})})()
 
 <a class="gbline" id="gbline" hidden href="./shop/#groupbuy"><span class="gl-tag"></span><b></b><span class="gl-more">團購預告 →</span></a>
 <script>(function(){
-  var now=Date.now(), all=[{"t": "Kai 康普茶", "o": "2026-11-30T00:00:00+08:00", "e": "2026-12-07T23:59:00+08:00", "u": ""}, {"t": "核桃肽機能耳掛咖啡＋駭客咖啡", "o": "2026-12-08T00:00:00+08:00", "e": "2026-12-20T23:59:00+08:00", "u": "https://drneil.tw/product/hackercoffee/"}].filter(function(r){ return now<=new Date(r.e); });
+  var now=Date.now(), all=[{"t": "Kai 康普茶", "o": "2026-11-30T00:00:00+08:00", "e": "2026-12-07T23:59:00+08:00", "u": "", "i": false}, {"t": "核桃肽機能耳掛咖啡＋駭客咖啡", "o": "2026-12-08T00:00:00+08:00", "e": "2026-12-20T23:59:00+08:00", "u": "https://drneil.tw/product/hackercoffee/", "i": false}, {"t": "超級食物：野櫻莓、沙棘、蘋果生醋", "o": "2026-12-28T00:00:00+08:00", "e": "2027-01-10T23:59:00+08:00", "u": "https://drneil.tw/healthshare/", "i": true}].filter(function(r){ return now<=new Date(r.e); });
   var r=all.filter(function(r){ return now<new Date(r.o); })[0] || all[0]; if(!r) return;
   function md(s){ return new Date(s).toLocaleDateString('en-US',{timeZone:'Asia/Taipei',month:'numeric',day:'numeric'}); }
   var a=document.getElementById('gbline'), soon=now<new Date(r.o);
   a.querySelector('.gl-tag').textContent=soon?'下一檔 '+md(r.o):'團購進行中';
   a.querySelector('b').textContent=r.t+(soon?'':'（到 '+md(r.e)+'）');
   a.querySelector('.gl-more').textContent=soon?'團購預告 →':'去看看 →';
-  if(!soon && r.u) a.href=r.u;   // 團購進行中且有站內頁（groupbuys.json 的 site_url）就直接到那頁（Neil 2026-12-08）
+  if((!soon || r.i) && r.u) a.href=r.u;   // 團購進行中且有站內頁（groupbuys.json 的 site_url）就直接到那頁（Neil 2026-12-08）
   a.hidden=false;
 })();</script>
 <section class="hero"><div class="wrap">
