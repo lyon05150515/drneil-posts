@@ -3,7 +3,7 @@
 :root{
   --deep:#2F4A3C; --deep-ink:#2F4A3C; --hdr:rgba(244,247,242,.94);
   --bg:#F4F7F2; --white:#FFFFFF; --soft:#E3ECE2; --soft-2:#DCE6DC; --mid:#8FAE9A;
-  --green:#4F6F5B; --green-d:#3E5A49; --head:#2F4A3C; --ink:#2F3A34; --muted:#6F7C74;
+  --green:#4F6F5B; --green-d:#3E5A49; --head:#2F4A3C; --ink:#2F3A34; --muted:#5B6860;
   --line:#D8E0D6; --maxw:1120px; --r:18px;
   --sea:#E9A46A; --sea-d:#E0975A; --sea-ink:#4B2610;   /* 團購檔期：柔橘，取自首頁預告帶「一年僅兩次」標籤 */
 }
@@ -11,7 +11,8 @@
 html{-webkit-text-size-adjust:100%; scroll-behavior:smooth}
 body{
   margin:0; background:var(--bg); color:var(--ink);
-  font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",-apple-system,sans-serif;
+  /* 內文用裝置內建黑體，不下載網頁字型（2026-12-22：網頁字型佔每頁流量約 85%）；只有標題明體走 Google Fonts */
+  font-family:"PingFang TC","Noto Sans TC","Noto Sans CJK TC","Microsoft JhengHei",-apple-system,sans-serif;
   font-size:17px; line-height:1.9; letter-spacing:.03em; -webkit-font-smoothing:antialiased;
 }
 img{max-width:100%; height:auto}
@@ -168,7 +169,7 @@ h2.plain{font-size:22px; margin:0 0 22px}
 .searchbar #qbtn{flex:none; padding:13px 26px; border-radius:99px; white-space:nowrap; cursor:pointer}
 @media (max-width:520px){
   .searchbar{flex-direction:column}
-  .searchbar #qbtn{width:100%}
+  .searchbar .btn{width:100%; margin:0}
 }
 .chips{display:flex; flex-wrap:wrap; gap:8px; margin:18px 0 6px; justify-content:center}
 .chips button{
@@ -236,9 +237,9 @@ footer.site .soc{margin:18px 0 14px}
 footer.site .soc a{margin:0 12px; color:#F3F6F1; font-weight:500; letter-spacing:.1em}
 footer.site .soc a:hover{color:var(--mid)}
 footer.site .disc{margin:6px 0; color:#B5C4B8}
-footer.site .copy{margin:0; font-size:13.5px; color:#8FA595}
+footer.site .copy{margin:0; font-size:13.5px; color:#A9BBAE}
 footer.site .cite-link{margin:8px 0 0; font-size:12.5px}
-footer.site .cite-link a{color:#8FA595; text-decoration:underline; text-underline-offset:2px; letter-spacing:.02em}
+footer.site .cite-link a{color:#A9BBAE; text-decoration:underline; text-underline-offset:2px; letter-spacing:.02em}
 footer.site .cite-link a:hover{color:#D5DED6}
 
 /* ── 手機 ── */
@@ -279,7 +280,7 @@ footer.site .cite-link a:hover{color:#D5DED6}
   .qa .q{margin-right:6%} .qa .a{margin-left:6%}
 }
 @media (max-width:520px){
-  .wrap{padding:0 18px}
+  .wrap{padding-left:18px; padding-right:18px}   /* 不可以寫 padding:0 18px，會把文章頁、列表頁的上下留白洗掉 */
   .btn{padding:10px 24px}
   .pn{grid-template-columns:1fr} .pn a.r{grid-column:1}
 }
@@ -620,7 +621,7 @@ html[data-theme="dark"] .theme .s{display:inline}
 .cf-feats{display:grid; grid-template-columns:repeat(4,1fr); gap:18px}
 .cf-feats div{background:var(--white); border-radius:var(--r); padding:26px 22px}
 .block.white .cf-feats div{background:var(--bg)}
-.cf-feats b{display:block; font-family:"Avenir Next","Helvetica Neue",Arial,sans-serif; color:var(--mid); font-size:14px; letter-spacing:.2em; margin-bottom:8px}
+.cf-feats b{display:block; font-family:"Avenir Next","Helvetica Neue",Arial,sans-serif; color:var(--green); font-size:14px; letter-spacing:.2em; margin-bottom:8px}
 .cf-feats h3{font-size:18px; margin:0 0 8px}
 .cf-feats p{margin:0; font-size:15.5px; line-height:1.8}
 .cf-two{display:grid; grid-template-columns:1fr 1fr; gap:28px}
@@ -1740,7 +1741,7 @@ article.post .subbox{grid-template-columns:1fr; gap:16px}
 .chero .cnow{margin-top:14px; display:inline-block; background:var(--soft); color:var(--green); font-size:14px; font-weight:600; padding:5px 16px; border-radius:99px}
 .clayer{margin-top:52px}
 .chead{display:flex; align-items:baseline; gap:14px; flex-wrap:wrap}
-.cno{font-family:"Noto Serif TC",serif; font-size:34px; font-weight:700; color:var(--mid); line-height:1}
+.cno{font-family:"Noto Serif TC",serif; font-size:34px; font-weight:700; color:var(--green); line-height:1}
 .chead h2{font-family:"Noto Serif TC",serif; font-size:24px; margin:0; color:var(--head)}
 .ctag{margin-left:auto; font-size:13px; color:var(--muted)}
 .csub{color:var(--muted); font-size:15px; margin:6px 0 20px 48px}
@@ -2191,3 +2192,20 @@ footer.site .soc a{display:inline-flex; align-items:center; min-height:44px; pad
 .nn .qredo{margin:0}
 .ol-two .small{font-size:14.5px; color:var(--muted); line-height:1.7}
 .ol-two img.fit{object-fit:contain; background:#fff}
+
+/* ── 2026-12-22：分類在手機只露出幾個 ── */
+.chipmore{display:none}
+@media (max-width:520px){
+  .chips:not(.open) a.x{display:none}
+  .chips .chipmore{display:inline-block; color:var(--green); border-color:var(--green); background:transparent}
+}
+/* 文章底下：對應的影音課程 */
+.epbar{display:flex; align-items:center; gap:18px; margin:34px 0 14px; padding:14px; background:var(--soft); border-radius:var(--r); color:var(--ink)}
+.epbar:hover{background:var(--soft-2)}
+.epth{position:relative; flex:none; width:168px; aspect-ratio:16/9; border-radius:10px; overflow:hidden; display:block}
+.epth img{width:100%; height:100%; object-fit:cover; display:block}
+.epth .play{position:absolute; inset:0; margin:auto; width:38px; height:38px; border-radius:50%; background:rgba(255,255,255,.92); color:#2F4A3C; display:flex; align-items:center; justify-content:center}
+.epth .play svg{width:17px; height:17px}
+.eptx small{display:block; font-size:14px; color:var(--muted); line-height:1.6}
+.eptx b{display:block; font-size:18px; line-height:1.55; color:var(--head)}
+@media (max-width:520px){ .epbar{gap:14px; padding:12px} .epth{width:124px} .eptx b{font-size:16.5px} }
