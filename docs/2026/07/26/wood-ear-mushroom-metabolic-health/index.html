@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="../../../../assets/site.css?v=ebb9b513">
+<link rel="stylesheet" href="../../../../assets/site.css?v=55f0a72e">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "木耳，比你想的更適合代謝健康", "datePublished": "2026-07-26T22:22:41+08:00", "image": "https://drneil.tw/media/2026/07/wood-ear-mushroom-metabolic-health-cover-2-900.jpg", "description": "木耳含有的多醣體和膳食纖維，透過改善腸道菌相、降低飯後血糖峰值，對胰島素阻抗和代謝健康有幫助。", "author": {"@type": "Person", "name": "李思賢醫師（思思醫師）", "url": "https://drneil.tw/about/"}, "publisher": {"@type": "Person", "name": "思思醫師"}, "mainEntityOfPage": "https://drneil.tw/2026/07/26/wood-ear-mushroom-metabolic-health/"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://drneil.tw/"}, {"@type": "ListItem", "position": 2, "name": "家醫專欄", "item": "https://drneil.tw/column/"}, {"@type": "ListItem", "position": 3, "name": "木耳，比你想的更適合代謝健康", "item": "https://drneil.tw/2026/07/26/wood-ear-mushroom-metabolic-health/"}]}</script>
 </head>
 <body>
@@ -164,6 +164,37 @@ document.querySelectorAll('[data-shuffle]').forEach(g => {
 });
 </script>
 </main>
+<dialog class="gbpop" id="gbpop" tabindex="-1" autofocus data-tone="berry" aria-labelledby="gbpop-h"
+  data-id="2026-12-superfood" data-open="2026-12-28T00:00:00+08:00" data-end="2027-01-10T23:59:00+08:00">
+  <button type="button" class="gbpop-x" aria-label="關閉"><svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16"/></svg></button>
+  <div class="gbpop-in">
+    <img data-src="../../../../assets/img/healthshare/aronia.jpg.webp" alt="把深紫色的野櫻莓原汁倒進玻璃杯">
+    <div class="gbpop-t"><span class="gbpop-tag"></span>
+      <h2 id="gbpop-h">超級食物團購</h2>
+      <p>野櫻莓、沙棘、蘋果生醋，還有做菜用得到的食材。</p>
+      <p class="gbpop-gift">野櫻莓、沙棘原汁六瓶組，加贈玻璃杯</p>
+      <p class="gbpop-when">12/28（一）到 1/10（日）</p>
+      <a class="gbpop-go" href="https://drneil.tw/healthshare/" onclick="if(location.hostname==='drneil.tw')try{navigator.sendBeacon('https://drneil-api.drneil-tw.workers.dev/hit',new URLSearchParams({path:'/buy/'}))}catch(e){}">看團購內容</a>
+    </div>
+  </div>
+</dialog>
+<script>(function(){
+  var d=document.getElementById('gbpop'); if(!d||!d.showModal) return;
+  var now=Date.now(), o=+new Date(d.dataset.open), e=+new Date(d.dataset.end); if(now<o||now>e) return;
+  function day(t){return Math.floor((t+288e5)/864e5)}   // 台灣日期
+  var key='gbpop-'+d.dataset.id, today=String(day(now));
+  try{ if(localStorage.getItem(key)===today) return; }catch(_){}
+  function seen(){ try{localStorage.setItem(key,today)}catch(_){} }
+  var left=day(e)-day(now)+1;
+  d.querySelector('.gbpop-tag').textContent=day(now)===day(o)?'今天開團':left===1?'最後一天':'團購進行中，剩 '+left+' 天';
+  var im=d.querySelector('img'); im.src=im.dataset.src;
+  function shut(){ seen(); d.close(); }   // 先記再關：close 事件是非同步的，馬上換頁會來不及記
+  d.querySelector('.gbpop-x').onclick=shut;
+  d.addEventListener('click',function(ev){ if(ev.target===d) shut(); });   // 點框外也關
+  d.addEventListener('cancel',seen); d.addEventListener('close',seen);   // Esc、Android 返回鍵
+  d.querySelector('.gbpop-go').addEventListener('click',seen);
+  d.showModal(); d.focus();   // 焦點放在框本身，叉叉才不會一打開就有外圈
+})();</script>
 <a class="buyfab" href="https://drneil.tw/healthshare/"  aria-label="本週團購" data-open="2026-12-28" data-end="2027-01-10" data-label="超級食物團購" data-tone="berry" onclick="if(location.hostname==='drneil.tw')try{navigator.sendBeacon('https://drneil-api.drneil-tw.workers.dev/hit',new URLSearchParams({path:'/buy/'}))}catch(e){}"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M224,56V80H32V56a8,8,0,0,1,8-8H216A8,8,0,0,1,224,56Z" opacity="0.2"/><path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,16V72H40V56Zm0,144H40V88H216V200Zm-40-88a48,48,0,0,1-96,0,8,8,0,0,1,16,0,32,32,0,0,0,64,0,8,8,0,0,1,16,0Z"/></svg><svg class="ic-sale" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.5 4.5C14.5 9 11.500 12.500 8 14.600M15.500 4.500C17 9 20 12.500 24 14.600M15.500 4.500V20.600"/><g fill="currentColor" fill-opacity=".2"><circle cx="8" cy="19" r="4.4"/><circle cx="24" cy="19" r="4.4"/><circle cx="15.8" cy="25" r="4.4"/></g><path d="M15.500 4.500c2.800-3 6.800-3.300 10.500-1.500-1.800 3.300-6.500 4.500-10.500 1.500z" fill="currentColor" fill-opacity=".2"/></svg><span>本週團購</span><b class="buydays"></b></a>
 <script>/* 團購檔期內：按鈕變橘＋顯示倒數天數（跨午夜自動切換，結束日後自動恢復） */
 (function(){function p(s){var m=(s||'').split('-');return m.length===3?new Date(+m[0],+m[1]-1,+m[2]):null;}
