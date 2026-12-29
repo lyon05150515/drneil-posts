@@ -509,7 +509,7 @@ footer.site .soc a{margin:0}
 .related .grid{gap:24px 20px; margin-bottom:8px}
 .related .card h3{font-size:16.5px}
 .related .card p{display:none}
-@media (max-width:900px){ .related .grid{grid-template-columns:1fr 1fr} .related .grid .card:nth-child(3){display:none} }
+@media (max-width:900px){ .related .grid{grid-template-columns:1fr 1fr} .related .grid .card:nth-child(3):last-child{display:none} }
 /* 鍵盤操作時看得到焦點在哪 */
 a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--mid); outline-offset:2px}
 
